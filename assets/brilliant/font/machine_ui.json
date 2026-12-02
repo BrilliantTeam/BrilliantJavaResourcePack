@@ -872,16 +872,16 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/duper.png",
-      "ascent": 11,
-      "height": 16,
+      "file": "minecraft:item/oak_sign.png",
+      "ascent": 7,
+      "height": 32,
       "chars": [
         "\ued62"
       ]
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/packer.png",
+      "file": "brilliant:block/machine/duper.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -890,7 +890,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:font/machine_ui/exp_hopper.png",
+      "file": "brilliant:block/machine/packer.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -899,7 +899,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/reflux.png",
+      "file": "brilliant:font/machine_ui/exp_hopper.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -908,7 +908,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/transporter_in.png",
+      "file": "brilliant:block/machine/reflux.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -917,7 +917,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/transporter_out.png",
+      "file": "brilliant:block/machine/transporter_in.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -926,7 +926,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/feeder.png",
+      "file": "brilliant:block/machine/transporter_out.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -935,7 +935,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/damager.png",
+      "file": "brilliant:block/machine/feeder.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -944,7 +944,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/breaker.png",
+      "file": "brilliant:block/machine/damager.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -953,7 +953,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/placer.png",
+      "file": "brilliant:block/machine/breaker.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -962,7 +962,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/stripper.png",
+      "file": "brilliant:block/machine/placer.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -971,7 +971,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/pather.png",
+      "file": "brilliant:block/machine/stripper.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -980,7 +980,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:font/machine_ui/trash.png",
+      "file": "brilliant:block/machine/pather.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -989,7 +989,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/hopper.png",
+      "file": "brilliant:font/machine_ui/trash.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -998,7 +998,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/crafter.png",
+      "file": "minecraft:item/hopper.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1007,7 +1007,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/chest.png",
+      "file": "brilliant:block/machine/crafter.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1016,7 +1016,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/shulker_box.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/chest.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1025,7 +1025,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/cow_spawn_egg.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/shulker_box.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1034,7 +1034,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/zombie_spawn_egg.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/cow_spawn_egg.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1043,7 +1043,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/cobblestone_iron.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/zombie_spawn_egg.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1052,7 +1052,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/grass_block.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/cobblestone_iron.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1061,7 +1061,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/stripped_oak_log.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/grass_block.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1070,7 +1070,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/close2.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/stripped_oak_log.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1079,7 +1079,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/crafting_table.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/close2.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1088,7 +1088,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/glass_bottle.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/crafting_table.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1097,11 +1097,29 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/experience_bottle.png",
+      "file": "minecraft:item/glass_bottle.png",
       "ascent": 11,
       "height": 16,
       "chars": [
         "\ued7b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/experience_bottle.png",
+      "ascent": 11,
+      "height": 16,
+      "chars": [
+        "\ued7c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/redstone.png",
+      "ascent": 11,
+      "height": 16,
+      "chars": [
+        "\ued7d"
       ]
     }
   ]

@@ -863,7 +863,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:font/machine_ui/trash.png",
+      "file": "brilliant:block/machine/trash.png",
       "ascent": 7,
       "height": 32,
       "chars": [
@@ -872,11 +872,23 @@
     },
     {
       "type": "bitmap",
+      "file": "brilliant:block/machine/trash_active.png",
+      "ascent": 7,
+      "height": 32,
+      "chars": [
+        "\ued62",
+        "\u0000",
+        "\u0000",
+        "\u0000"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "minecraft:item/oak_sign.png",
       "ascent": 7,
       "height": 32,
       "chars": [
-        "\ued62"
+        "\ued63"
       ]
     },
     {
@@ -885,7 +897,7 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued63"
+        "\ued64"
       ]
     },
     {
@@ -894,7 +906,7 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued64"
+        "\ued65"
       ]
     },
     {
@@ -903,7 +915,7 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued65"
+        "\ued66"
       ]
     },
     {
@@ -912,7 +924,7 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued66"
+        "\ued67"
       ]
     },
     {
@@ -921,7 +933,7 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued67"
+        "\ued68"
       ]
     },
     {
@@ -930,7 +942,7 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued68"
+        "\ued69"
       ]
     },
     {
@@ -939,7 +951,7 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued69"
+        "\ued6a"
       ]
     },
     {
@@ -948,7 +960,7 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued6a"
+        "\ued6b"
       ]
     },
     {
@@ -957,7 +969,7 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued6b"
+        "\ued6c"
       ]
     },
     {
@@ -966,7 +978,7 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued6c"
+        "\ued6d"
       ]
     },
     {
@@ -975,7 +987,7 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued6d"
+        "\ued6e"
       ]
     },
     {
@@ -984,21 +996,12 @@
       "ascent": 11,
       "height": 16,
       "chars": [
-        "\ued6e"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "brilliant:font/machine_ui/trash.png",
-      "ascent": 11,
-      "height": 16,
-      "chars": [
         "\ued6f"
       ]
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/hopper.png",
+      "file": "brilliant:block/machine/trash.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1007,7 +1010,7 @@
     },
     {
       "type": "bitmap",
-      "file": "brilliant:block/machine/crafter.png",
+      "file": "minecraft:item/hopper.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1016,7 +1019,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/chest.png",
+      "file": "brilliant:block/machine/crafter.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1025,7 +1028,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/shulker_box.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/chest.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1034,7 +1037,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/cow_spawn_egg.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/shulker_box.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1043,7 +1046,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/zombie_spawn_egg.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/cow_spawn_egg.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1052,7 +1055,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/cobblestone_iron.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/zombie_spawn_egg.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1061,7 +1064,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/grass_block.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/cobblestone_iron.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1070,7 +1073,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/stripped_oak_log.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/grass_block.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1079,7 +1082,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/close2.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/stripped_oak_log.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1088,7 +1091,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/custom/brilliant/shopgui/crafting_table.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/close2.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1097,7 +1100,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/glass_bottle.png",
+      "file": "minecraft:item/custom/brilliant/shopgui/crafting_table.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1106,7 +1109,7 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/experience_bottle.png",
+      "file": "minecraft:item/glass_bottle.png",
       "ascent": 11,
       "height": 16,
       "chars": [
@@ -1115,11 +1118,20 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/redstone.png",
+      "file": "minecraft:item/experience_bottle.png",
       "ascent": 11,
       "height": 16,
       "chars": [
         "\ued7d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/redstone.png",
+      "ascent": 11,
+      "height": 16,
+      "chars": [
+        "\ued7e"
       ]
     }
   ]

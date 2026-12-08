@@ -120,7 +120,14 @@ def check(ctx, jar_path):
     minor = version["pack_version"]["resource_minor"]
     dirs = overlays(major, minor)
     names = set(jar.namelist())
-    if CORE + "text.vsh" in names:
+    if CORE + "text.vsh" in names and b"AFFECTED_BY_FOG_AND_LIGHT" in jar.read(CORE + "text.vsh"):
+        cases = [
+            ("text", ("AFFECTED_BY_FOG_AND_LIGHT",), False, True),
+            ("text", ("AFFECTED_BY_FOG_AND_LIGHT", "IS_GRAYSCALE"), False, True),
+            ("text", (), True, False),
+            ("text", ("IS_GRAYSCALE",), True, False),
+        ]
+    elif CORE + "text.vsh" in names:
         cases = [
             ("text", (), False, True),
             ("text", ("IS_GRAYSCALE",), False, True),
@@ -150,7 +157,7 @@ def check(ctx, jar_path):
             assert near(actual, round((LIGHT if recolor else TITLE) * scale)), f"{label}: 標題 {actual}"
             actual = draw(ctx, program, jar, SHADOW, ORTHO, lightmap)
             assert near(actual, round(SHADOW * scale)), f"{label}: 陰影 {actual}"
-            if lit:
+            if lit or "IS_GUI" not in defines:
                 actual = draw(ctx, program, jar, TITLE, PERSPECTIVE, lightmap)
                 assert near(actual, round(TITLE * scale)), f"{label}: 世界文字 {actual}"
     print(f"OK {version['id']} format={major}.{minor} overlays={dirs} shaders={sorted({c[0] for c in cases})}")

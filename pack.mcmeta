@@ -2,20 +2,25 @@
   "pack": {
     "pack_format": 75.0,
     "min_format": 75.0,
-    "max_format": [97, 1],
-    "description": "§7適用於 §f§l1.21.11 - 26.3 §r§7由 §6§l輝煌伺服器 §r§7製作"
+    "max_format": [104, 0],
+    "description": "§7適用於 §f§l1.21.11 - 26.4 §r§7由 §6§l輝煌伺服器 §r§7製作"
   },
   "overlays": {
     "entries": [
       {
         "directory": "26.1",
         "min_format": 84.0,
-        "max_format": [97, 1]
+        "max_format": [104, 0]
       },
       {
         "directory": "26.3",
         "min_format": 97.0,
-        "max_format": [97, 1]
+        "max_format": [104, 0]
+      },
+      {
+        "directory": "26.4",
+        "min_format": 104.0,
+        "max_format": [104, 0]
       }
     ]
   }

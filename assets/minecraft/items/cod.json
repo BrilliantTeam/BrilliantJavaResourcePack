@@ -93,6 +93,20 @@
                 }
             },
             {
+                "threshold": 1017,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "custom_items/brilliant/fishing/fish/017"
+                }
+            },
+            {
+                "threshold": 1018,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "custom_items/brilliant/fishing/fish/018"
+                }
+            },
+            {
                 "threshold": 1019,
                 "model": {
                     "type": "minecraft:model",
@@ -216,6 +230,13 @@
                 "model": {
                     "type": "minecraft:model",
                     "model": "custom_items/brilliant/fishing/fish/044"
+                }
+            },
+            {
+                "threshold": 1046,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "custom_items/brilliant/fishing/fish/046"
                 }
             },
             {
@@ -408,6 +429,13 @@
                 }
             },
             {
+                "threshold": 1084,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "custom_items/brilliant/fishing/fish/084"
+                }
+            },
+            {
                 "threshold": 1085,
                 "model": {
                     "type": "minecraft:model",
@@ -457,10 +485,24 @@
                 }
             },
             {
+                "threshold": 1098,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "custom_items/brilliant/fishing/fish/098"
+                }
+            },
+            {
                 "threshold": 1099,
                 "model": {
                     "type": "minecraft:model",
                     "model": "custom_items/brilliant/fishing/fish/099"
+                }
+            },
+            {
+                "threshold": 1109,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "custom_items/brilliant/fishing/fish/109"
                 }
             },
             {
@@ -632,6 +674,13 @@
                 }
             },
             {
+                "threshold": 1153,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "custom_items/brilliant/fishing/fish/153"
+                }
+            },
+            {
                 "threshold": 1159,
                 "model": {
                     "type": "minecraft:model",
@@ -695,6 +744,13 @@
                 }
             },
             {
+                "threshold": 1211,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "custom_items/brilliant/fishing/fish/171"
+                }
+            },
+            {
                 "threshold": 1212,
                 "model": {
                     "type": "minecraft:model",
@@ -706,6 +762,13 @@
                 "model": {
                     "type": "minecraft:model",
                     "model": "custom_items/brilliant/fishing/fish/173"
+                }
+            },
+            {
+                "threshold": 1214,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "custom_items/brilliant/fishing/fish/174"
                 }
             },
             {
@@ -748,6 +811,13 @@
                 "model": {
                     "type": "minecraft:model",
                     "model": "custom_items/brilliant/fishing/fish/189"
+                }
+            },
+            {
+                "threshold": 1230,
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "custom_items/brilliant/fishing/fish/190"
                 }
             },
             {

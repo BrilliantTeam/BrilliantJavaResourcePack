@@ -863,6 +863,24 @@
     },
     {
       "type": "bitmap",
+      "file": "brilliant:block/machine/transporter_out_empty.png",
+      "ascent": 7,
+      "height": 32,
+      "chars": [
+        "\ued7f",
+        "\u0000",
+        "\u0000",
+        "\u0000",
+        "\u0000",
+        "\u0000",
+        "\u0000",
+        "\u0000",
+        "\u0000",
+        "\u0000"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "brilliant:block/machine/trash.png",
       "ascent": 7,
       "height": 32,

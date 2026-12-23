@@ -4319,6 +4319,20 @@
                     "type": "model",
                     "model": "custom_items/blockentities/fontstatue/strippedoaklog/font_statue_z"
                 }
+            },
+            {
+                "threshold": 33000,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/blockentities/2026christmas/gift_fox"
+                }
+            },
+            {
+                "threshold": 33001,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/blockentities/2026christmas/gift_snow_fox"
+                }
             }
         ]
     }

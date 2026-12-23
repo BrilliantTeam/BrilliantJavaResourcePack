@@ -1861,6 +1861,32 @@
                         }
                     ]
                 }
+            },
+            {
+                "threshold": 20600,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2026christmas/santa_hat",
+                    "tints": [
+                        {
+                            "type": "minecraft:dye",
+                            "default": -5232091
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 20601,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2026christmas/santa_hat_fox",
+                    "tints": [
+                        {
+                            "type": "minecraft:dye",
+                            "default": -5232091
+                        }
+                    ]
+                }
             }
         ]
     }

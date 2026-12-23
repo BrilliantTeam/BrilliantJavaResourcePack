@@ -6073,6 +6073,27 @@
                     "type": "model",
                     "model": "custom_items/2026halloween/cat_nose"
                 }
+            },
+            {
+                "threshold": 60102,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2026christmas/xmastree_hat"
+                }
+            },
+            {
+                "threshold": 60103,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2026christmas/fox_earmuff"
+                }
+            },
+            {
+                "threshold": 60104,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2026christmas/gift_shooter"
+                }
             }
         ]
     }

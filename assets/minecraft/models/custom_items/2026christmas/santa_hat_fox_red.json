@@ -1,0 +1,7 @@
+{
+	"credit": "書碼",
+	"parent": "custom_items/2026christmas/santa_hat_fox",
+	"textures": {
+		"5": "item/custom/2026christmas/fox_baby"
+	}
+}

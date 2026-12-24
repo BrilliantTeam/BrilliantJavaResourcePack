@@ -1887,6 +1887,19 @@
                         }
                     ]
                 }
+            },
+            {
+                "threshold": 20602,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2026christmas/santa_hat_fox_red",
+                    "tints": [
+                        {
+                            "type": "minecraft:dye",
+                            "default": -5232091
+                        }
+                    ]
+                }
             }
         ]
     }

@@ -1,0 +1,9 @@
+{
+	"credit": "書碼",
+	"parent": "custom_items/2026christmas/fox_snow_globe",
+	"textures": {
+		"0": "item/custom/hat/fox_hat/fox_sleep",
+		"1": "item/custom/2025christmas/sickle_up",
+		"particle": "item/custom/2025christmas/sickle_up"
+	}
+}

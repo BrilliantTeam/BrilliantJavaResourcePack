@@ -6115,6 +6115,13 @@
                     "type": "model",
                     "model": "custom_items/2026christmas/santa_mustache_hat"
                 }
+            },
+            {
+                "threshold": 60108,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2026christmas/snowfox_tail"
+                }
             }
         ]
     }

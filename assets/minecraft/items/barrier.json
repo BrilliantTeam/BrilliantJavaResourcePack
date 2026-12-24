@@ -4333,6 +4333,38 @@
                     "type": "model",
                     "model": "custom_items/blockentities/2026christmas/gift_snow_fox"
                 }
+            },
+            {
+                "threshold": 33002,
+                "model": {
+                    "type": "composite",
+                    "models": [
+                        {
+                            "type": "model",
+                            "model": "custom_items/2026christmas/fox_snow_globe"
+                        },
+                        {
+                            "type": "model",
+                            "model": "custom_items/2026christmas/fox_snow_globe_ball"
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 33003,
+                "model": {
+                    "type": "composite",
+                    "models": [
+                        {
+                            "type": "model",
+                            "model": "custom_items/2026christmas/fox_snow_globe_red"
+                        },
+                        {
+                            "type": "model",
+                            "model": "custom_items/2026christmas/fox_snow_globe_ball"
+                        }
+                    ]
+                }
             }
         ]
     }

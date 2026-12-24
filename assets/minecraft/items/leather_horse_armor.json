@@ -1900,6 +1900,32 @@
                         }
                     ]
                 }
+            },
+            {
+                "threshold": 20603,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2026christmas/cocoa_mug",
+                    "tints": [
+                        {
+                            "type": "minecraft:dye",
+                            "default": -6661324
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 20604,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2026christmas/cocoa_mug_leo19421",
+                    "tints": [
+                        {
+                            "type": "minecraft:dye",
+                            "default": -6661324
+                        }
+                    ]
+                }
             }
         ]
     }

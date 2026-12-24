@@ -6101,6 +6101,20 @@
                     "type": "model",
                     "model": "custom_items/2026christmas/fox_earmuff_red"
                 }
+            },
+            {
+                "threshold": 60106,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2026christmas/santa_mustache"
+                }
+            },
+            {
+                "threshold": 60107,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2026christmas/santa_mustache_hat"
+                }
             }
         ]
     }

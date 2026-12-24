@@ -1,0 +1,7 @@
+{
+	"credit": "書碼",
+	"parent": "custom_items/2026christmas/cocoa_mug",
+	"textures": {
+		"4": "item/custom/2025christmas/sock_leo19421"
+	}
+}

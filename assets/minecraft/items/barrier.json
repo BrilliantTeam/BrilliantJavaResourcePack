@@ -2935,6 +2935,72 @@
                 }
             },
             {
+                "threshold": 28119,
+                "model": {
+                    "type": "model",
+                    "model": "brilliant:item/followers/eggblock_blue",
+                    "tints": [
+                        {
+                            "type": "minecraft:custom_model_data",
+                            "index": 0,
+                            "default": 9223679
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 28120,
+                "model": {
+                    "type": "model",
+                    "model": "brilliant:item/followers/eggblock_purple",
+                    "tints": [
+                        {
+                            "type": "minecraft:custom_model_data",
+                            "index": 0,
+                            "default": 15700479
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 28121,
+                "model": {
+                    "type": "model",
+                    "model": "brilliant:item/followers/eggblock_red",
+                    "tints": [
+                        {
+                            "type": "minecraft:custom_model_data",
+                            "index": 0,
+                            "default": 16777215
+                        },
+                        {
+                            "type": "minecraft:custom_model_data",
+                            "index": 1,
+                            "default": 16777164
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 28122,
+                "model": {
+                    "type": "model",
+                    "model": "brilliant:item/followers/eggblock_yellow",
+                    "tints": [
+                        {
+                            "type": "minecraft:custom_model_data",
+                            "index": 0,
+                            "default": 16758503
+                        },
+                        {
+                            "type": "minecraft:custom_model_data",
+                            "index": 1,
+                            "default": 16769304
+                        }
+                    ]
+                }
+            },
+            {
                 "threshold": 28123,
                 "model": {
                     "type": "model",

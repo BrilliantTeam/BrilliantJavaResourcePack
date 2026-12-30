@@ -1,0 +1,9 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"parent": "custom_items/2027hat/2027countdownhat",
+	"textures": {
+		"1": "item/custom/2027hat/2027countdownhat_dye",
+		"particle": "item/custom/2027hat/2027countdownhat_dye"
+	}
+}

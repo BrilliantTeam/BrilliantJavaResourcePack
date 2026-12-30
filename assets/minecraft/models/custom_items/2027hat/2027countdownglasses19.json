@@ -1,0 +1,9 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"parent": "custom_items/2027hat/2027countdownglasses",
+	"textures": {
+		"2": "item/custom/2027hat/2027countdown_animated_19",
+		"particle": "item/custom/2027hat/2027countdown_animated_19"
+	}
+}

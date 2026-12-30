@@ -4508,6 +4508,540 @@
                 }
             },
             {
+                "threshold": 52401,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -6618
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52402,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -3145946
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52403,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -7935194
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52404,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -14225590
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52405,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -14225011
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52406,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -14224678
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52407,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -14233601
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52408,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -14252033
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52409,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -13217537
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52410,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -9152562
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52411,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -6478081
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52412,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -1693953
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52413,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -55601
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52414,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -907645
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52415,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -969651
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52416,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -40666
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52417,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -25306
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52418,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -328966
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52419,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -5065028
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52420,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -10328466
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52421,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -13092800
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52422,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -7579600
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52423,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -7595984
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52424,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -14917060
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52425,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -14930824
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52426,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat_dye",
+                    "tints": [
+                        {
+                            "type": "minecraft:constant",
+                            "value": -20276
+                        }
+                    ]
+                }
+            },
+            {
+                "threshold": 52427,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownhat"
+                }
+            },
+            {
+                "threshold": 52501,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses1"
+                }
+            },
+            {
+                "threshold": 52502,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses2"
+                }
+            },
+            {
+                "threshold": 52503,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses3"
+                }
+            },
+            {
+                "threshold": 52504,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses4"
+                }
+            },
+            {
+                "threshold": 52505,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses5"
+                }
+            },
+            {
+                "threshold": 52506,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses6"
+                }
+            },
+            {
+                "threshold": 52507,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses7"
+                }
+            },
+            {
+                "threshold": 52508,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses8"
+                }
+            },
+            {
+                "threshold": 52509,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses9"
+                }
+            },
+            {
+                "threshold": 52510,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses10"
+                }
+            },
+            {
+                "threshold": 52511,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses11"
+                }
+            },
+            {
+                "threshold": 52512,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses12"
+                }
+            },
+            {
+                "threshold": 52513,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses13"
+                }
+            },
+            {
+                "threshold": 52514,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses14"
+                }
+            },
+            {
+                "threshold": 52515,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses15"
+                }
+            },
+            {
+                "threshold": 52516,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses16"
+                }
+            },
+            {
+                "threshold": 52517,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses17"
+                }
+            },
+            {
+                "threshold": 52518,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses18"
+                }
+            },
+            {
+                "threshold": 52519,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses19"
+                }
+            },
+            {
+                "threshold": 52520,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses20"
+                }
+            },
+            {
+                "threshold": 52521,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses21"
+                }
+            },
+            {
+                "threshold": 52522,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses22"
+                }
+            },
+            {
+                "threshold": 52523,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses23"
+                }
+            },
+            {
+                "threshold": 52524,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses24"
+                }
+            },
+            {
+                "threshold": 52525,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses25"
+                }
+            },
+            {
+                "threshold": 52526,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses26"
+                }
+            },
+            {
+                "threshold": 52527,
+                "model": {
+                    "type": "model",
+                    "model": "custom_items/2027hat/2027countdownglasses27"
+                }
+            },
+            {
                 "threshold": 53000,
                 "model": {
                     "type": "model",

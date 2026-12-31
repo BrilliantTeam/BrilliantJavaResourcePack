@@ -1,0 +1,20 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+            {
+                "when": "minecraft:cyan_cushion",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/cyan_cushion"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:block/cyan_carpet"
+        }
+    }
+}

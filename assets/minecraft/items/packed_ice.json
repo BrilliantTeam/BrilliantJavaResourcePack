@@ -1,0 +1,27 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+            {
+                "when": "minecraft:packed_ice_bricks",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/packed_ice_bricks"
+                }
+            },
+            {
+                "when": "minecraft:chiseled_packed_ice",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/chiseled_packed_ice"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:block/packed_ice"
+        }
+    }
+}

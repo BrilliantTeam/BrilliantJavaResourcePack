@@ -1,0 +1,7 @@
+{
+    "parent": "viabackwards:block/template_shelf_inventory",
+    "textures": {
+        "all": "viabackwards:block/poplar_shelf",
+        "particle": "viabackwards:block/stripped_poplar_log"
+    }
+}

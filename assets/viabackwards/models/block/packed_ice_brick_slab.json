@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/slab",
+    "textures": {
+        "bottom": "viabackwards:block/packed_ice_bricks",
+        "side": "viabackwards:block/packed_ice_bricks",
+        "top": "viabackwards:block/packed_ice_bricks"
+    }
+}

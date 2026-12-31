@@ -1,0 +1,41 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+            {
+                "when": "minecraft:magenta_wool_stairs",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/magenta_wool_stairs"
+                }
+            },
+            {
+                "when": "minecraft:purple_wool_stairs",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/purple_wool_stairs"
+                }
+            },
+            {
+                "when": "minecraft:magenta_concrete_stairs",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/magenta_concrete_stairs"
+                }
+            },
+            {
+                "when": "minecraft:purple_concrete_stairs",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/purple_concrete_stairs"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:block/purpur_stairs"
+        }
+    }
+}

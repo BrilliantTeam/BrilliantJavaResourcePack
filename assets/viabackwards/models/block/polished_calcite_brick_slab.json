@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/slab",
+    "textures": {
+        "bottom": "viabackwards:block/polished_calcite_bricks",
+        "side": "viabackwards:block/polished_calcite_bricks",
+        "top": "viabackwards:block/polished_calcite_bricks"
+    }
+}

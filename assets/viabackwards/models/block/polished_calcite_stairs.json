@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/stairs",
+    "textures": {
+        "bottom": "viabackwards:block/polished_calcite",
+        "side": "viabackwards:block/polished_calcite",
+        "top": "viabackwards:block/polished_calcite"
+    }
+}

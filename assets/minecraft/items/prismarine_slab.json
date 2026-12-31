@@ -1,0 +1,27 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+            {
+                "when": "minecraft:lime_wool_slab",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/lime_wool_slab"
+                }
+            },
+            {
+                "when": "minecraft:lime_concrete_slab",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/lime_concrete_slab"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:block/prismarine_slab"
+        }
+    }
+}

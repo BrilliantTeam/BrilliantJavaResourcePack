@@ -1,0 +1,27 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+            {
+                "when": "minecraft:cyan_wool_stairs",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/cyan_wool_stairs"
+                }
+            },
+            {
+                "when": "minecraft:cyan_concrete_stairs",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/cyan_concrete_stairs"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:block/oxidized_cut_copper_stairs"
+        }
+    }
+}

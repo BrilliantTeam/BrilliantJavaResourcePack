@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/stairs",
+    "textures": {
+        "bottom": "viabackwards:block/snow_bricks",
+        "side": "viabackwards:block/snow_bricks",
+        "top": "viabackwards:block/snow_bricks"
+    }
+}

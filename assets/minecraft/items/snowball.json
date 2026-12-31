@@ -4,8 +4,22 @@
         "type": "range_dispatch",
         "property": "custom_model_data",
         "fallback": {
-            "type": "model",
-            "model": "minecraft:item/snowball"
+            "type": "minecraft:select",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "cases": [
+                {
+                    "when": "minecraft:ice_ball",
+                    "model": {
+                        "type": "minecraft:model",
+                        "model": "viabackwards:item/ice_ball"
+                    }
+                }
+            ],
+            "fallback": {
+                "type": "model",
+                "model": "minecraft:item/snowball"
+            }
         },
         "entries": [
             {

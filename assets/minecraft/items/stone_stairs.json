@@ -1,0 +1,27 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+            {
+                "when": "minecraft:light_gray_wool_stairs",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/light_gray_wool_stairs"
+                }
+            },
+            {
+                "when": "minecraft:light_gray_concrete_stairs",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:block/light_gray_concrete_stairs"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:block/stone_stairs"
+        }
+    }
+}

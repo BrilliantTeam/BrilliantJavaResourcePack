@@ -1,0 +1,20 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+            {
+                "when": "minecraft:pink_cushion",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/pink_cushion"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:block/pink_carpet"
+        }
+    }
+}

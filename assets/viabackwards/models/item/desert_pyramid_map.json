@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "viabackwards:item/desert_pyramid_map"
+    }
+}

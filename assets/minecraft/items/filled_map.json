@@ -1,0 +1,135 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+            {
+                "when": "minecraft:ocean_monument_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/ocean_monument_map"
+                }
+            },
+            {
+                "when": "minecraft:woodland_mansion_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/woodland_mansion_map"
+                }
+            },
+            {
+                "when": "minecraft:buried_trial_chambers_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/buried_trial_chambers_map"
+                }
+            },
+            {
+                "when": "minecraft:jungle_pyramid_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/jungle_pyramid_map"
+                }
+            },
+            {
+                "when": "minecraft:swamp_hut_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/swamp_hut_map"
+                }
+            },
+            {
+                "when": "minecraft:desert_village_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/desert_village_map"
+                }
+            },
+            {
+                "when": "minecraft:plains_village_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/plains_village_map"
+                }
+            },
+            {
+                "when": "minecraft:savanna_village_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/savanna_village_map"
+                }
+            },
+            {
+                "when": "minecraft:snowy_village_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/snowy_village_map"
+                }
+            },
+            {
+                "when": "minecraft:taiga_village_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/taiga_village_map"
+                }
+            },
+            {
+                "when": "minecraft:buried_treasure_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/buried_treasure_map"
+                }
+            },
+            {
+                "when": "minecraft:buried_ancient_city_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/buried_ancient_city_map"
+                }
+            },
+            {
+                "when": "minecraft:buried_mineshaft_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/buried_mineshaft_map"
+                }
+            },
+            {
+                "when": "minecraft:desert_pyramid_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/desert_pyramid_map"
+                }
+            },
+            {
+                "when": "minecraft:abandoned_camp_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/abandoned_camp_map"
+                }
+            },
+            {
+                "when": "minecraft:warm_ocean_ruins_map",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "viabackwards:item/warm_ocean_ruins_map"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/filled_map",
+            "tints": [
+                {
+                    "type": "minecraft:constant",
+                    "value": -1
+                },
+                {
+                    "type": "minecraft:map_color",
+                    "default": 4603950
+                }
+            ]
+        }
+    }
+}

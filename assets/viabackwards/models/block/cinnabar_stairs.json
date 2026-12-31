@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/stairs",
+    "textures": {
+        "bottom": "viabackwards:block/cinnabar",
+        "side": "viabackwards:block/cinnabar",
+        "top": "viabackwards:block/cinnabar"
+    }
+}

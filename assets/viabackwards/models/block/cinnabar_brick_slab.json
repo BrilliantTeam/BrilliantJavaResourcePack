@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/slab",
+    "textures": {
+        "bottom": "viabackwards:block/cinnabar_bricks",
+        "side": "viabackwards:block/cinnabar_bricks",
+        "top": "viabackwards:block/cinnabar_bricks"
+    }
+}

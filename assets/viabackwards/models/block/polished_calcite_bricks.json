@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:block/cube_all",
+    "textures": {
+        "all": "viabackwards:block/polished_calcite_bricks"
+    }
+}
